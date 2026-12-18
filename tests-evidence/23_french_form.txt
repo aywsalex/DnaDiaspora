@@ -1,0 +1,5 @@
+preset: commercial warehouses
+WhatsApp: Bonjour DnA Commercial, je cherche un entrepôt et souhaite parler de mon besoin.
+errors shown: ['', '', 'Veuillez remplir ce champ.', 'Veuillez remplir ce champ.', '', '', '', '', 'Veuillez accepter la politique de confidentialité pour envoyer votre demande.']
+success: Merci. Votre demande a bien été reçue. |  | Votre référence est DNA-COM-TEST. L’équipe DnA Commercial vous contactera. Si vous préférez, poursuivez la conversation sur WhatsApp dès maintenant. |  | Co
+payload lang/division/service: fr commercial warehouses | js errors: []

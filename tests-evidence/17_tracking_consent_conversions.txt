@@ -1,0 +1,23 @@
+PASS  production, before consent: banner visible
+PASS  before consent: no statistics, no GA  · (0, 0)
+PASS  after accept: GA loaded, landing page_view recorded  · ['landing:direct']
+PASS  consent mode: default denied, then granted
+PASS  double click sends one enquiry  · 1
+PASS  new enquiry: exactly one generate_lead and one enquiry_success  · ['form_start', 'generate_lead']
+PASS  no personal data in analytics
+PASS  production enquiry is not marked as test
+PASS  duplicate response for an already counted reference: no new conversion
+PASS  refresh after success: no conversion re-fired
+PASS  failed submission: error shown, no conversion  · ['form_start']
+PASS  network error then retry: same submission id reused
+PASS  retry answered as duplicate (lost response): counted exactly once  · ['form_start', 'generate_lead']
+PASS  withdraw: GA cookies deleted
+PASS  after withdrawal: no statistics, no GA, banner not forced
+PASS  test session: banner not shown
+PASS  test session continues without ?test=1: enquiry marked is_test
+PASS  test session: no statistics, no GA, no conversion
+PASS  non-production host: enquiry is_test, no statistics, no GA
+PASS  mailto links all Info@dnadiaspora.com  · {'mailto:Info@dnadiaspora.com'}
+PASS  email click tracked (not as a lead)
+
+21 passed, 0 failed

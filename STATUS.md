@@ -1,0 +1,25 @@
+# STATUS: DnA Properties website, final package (17 December 2026)
+
+| Area | Development status | Testing status | Owner connection required |
+|---|---|---|---|
+| Website | **Complete.** 72 pages + 404, approved design, logo, colours, Outfit, needs selector, enquiry form, optional booking button (appears once a booking link is set) | **Complete and locally tested:** every page at 3 widths in both builds, links, overflow, console, accessibility 73/73 | None |
+| Photography | **Complete.** Approved photos in responsive WebP, alt text on all images, hero preloaded, lazy loading below the fold, credits page (illustrative photos stated as such) | **Complete and locally tested** | None (authorisation confirmed) |
+| Multilingual pages | **Complete.** EN, NL, FR for home, divisions, 12 services, contact, about, privacy, cookies; guides EN/NL/FR as published | **Complete and locally tested:** reciprocal hreflang 192 pairs, French form and messages | None |
+| SEO | **Complete.** Titles/descriptions/H1s on the target keywords, canonicals, sitemap (66 production URLs), robots.txt, JSON-LD, breadcrumbs, internal links | **Complete and locally tested:** validator + SEO check 0 errors | Search Console (see below) |
+| GitHub repository | **Complete.** `dnadiaspora`, Git history, tag `v10`, `.gitignore`, config templates, no secrets | **Complete and locally tested:** secret scan 0 findings | **Complete and awaiting owner connection:** publish as private repository (step 1) |
+| GitHub Actions | **Complete.** Secret scan → build (staging/production) → validation → deploy; deployment stops on any failure; PRs validated only | **Complete and locally tested:** all steps in a fresh clone, actionlint, 6 planted faults blocked | **Complete and awaiting live verification:** first run on GitHub |
+| GitHub Pages | **Complete.** Static output, `.nojekyll`, custom 404, staging build for the project path, production build for the domain, CSP/Referrer meta; limitations documented (no custom headers, no `/index.html` 301) | **Complete and locally tested** (GitHub serving imitated locally) | **Complete and awaiting owner connection:** enable Pages, paid plan for private repository (step 1) |
+| Squarespace DNS | **Complete.** Current records re-confirmed; exact records to delete/add/keep; GitHub values checked against GitHub docs; DMARC prepared; rollback records | Public DNS lookups only | **Complete and awaiting owner connection:** verification TXT, cutover (steps 4–5) |
+| Google Workspace | **Complete.** No mail record is changed; SPF/DKIM/MX explicitly preserved; DMARC monitoring record prepared | Records confirmed in public DNS | **Complete and awaiting live verification:** send/receive test before and after cutover (steps 3.1, 5.9) |
+| Supabase | **Complete.** Enquiry intake, references, duplicate prevention, rate limit, attribution, department, status pipeline, owner, follow-up, next action, proposal status, won/lost with revenue, follow-up list; migrations 01–03 ready (project ref filled in) | **Complete and locally tested:** production RPC + permissions; migrations 18/18 on local copy | **Complete and awaiting owner connection:** approve/apply migrations, backup first (step 2) |
+| Email notifications | **Complete.** Edge Function, EN/NL/FR templates, division subjects, reference + requirements summary, Info@ recipient and reply-to, webhook secret, idempotency, retries, delivery log, daily follow-up digest | **Complete and locally tested:** 33/33 with simulated provider | **Complete and awaiting owner connection:** Resend domain + key, secrets, deploy function, live delivery test (steps 2–3) |
+| Google Search Console | **Complete.** Indexable production pages, sitemap, robots, priority URL list, monitoring instructions | Structure tested | **Complete and awaiting owner connection:** domain verification, sitemap submission (step 6) |
+| Google Analytics | **Complete.** GA4 switched on by one GitHub variable; consent mode; staging can never load GA; no personal data | **Complete and locally tested** with a test ID | **Complete and awaiting owner connection:** measurement ID (step 7) |
+| Lead conversion tracking | **Complete.** One `generate_lead` per new enquiry, deduplicated; WhatsApp/email/phone clicks tracked but not leads; UTM/gclid/referrer channels; test traffic excluded | **Complete and locally tested:** 21/21 + attribution 8/8 | **Complete and awaiting live verification** (step 8) |
+
+## Content decisions still open (not development)
+- The division pages contain "free first call", "fixed fee" and "no commission from sellers" (EN, NL, FR). Keep them only if they are your
+  confirmed terms; otherwise say which to remove and they are removed in one change.
+- Booking link for consultations: optional. Paste it into `config/site.config.json` → `production.bookingUrl` and the button appears.
+- Google Business Profile: created by you with verified details (address, hours).
+- A native French speaker's read-through of the French pages is recommended before advertising in French.

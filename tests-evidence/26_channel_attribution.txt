@@ -1,0 +1,9 @@
+PASS google ads (gclid): channel=google_ads expected=google_ads | sample: {"event": "page_view", "page": "/commercial/warehouses/", "source": "landing:google_ads"}
+PASS paid utm: channel=paid expected=paid | sample: {"event": "page_view", "page": "/commercial/warehouses/", "source": "landing:paid:facebook"}
+PASS social referrer: channel=social expected=social | sample: {"event": "page_view", "page": "/commercial/warehouses/", "source": "landing:social"}
+PASS organic google: channel=organic expected=organic | sample: {"event": "page_view", "page": "/commercial/warehouses/", "source": "landing:organic"}
+PASS organic bing: channel=organic expected=organic | sample: {"event": "page_view", "page": "/commercial/warehouses/", "source": "landing:organic"}
+PASS newsletter utm: channel=campaign expected=campaign | sample: {"event": "page_view", "page": "/commercial/warehouses/", "source": "landing:campaign:newsletter"}
+PASS referral: channel=referral expected=referral | sample: {"event": "page_view", "page": "/commercial/warehouses/", "source": "landing:referral"}
+PASS direct: channel=direct expected=direct | sample: {"event": "page_view", "page": "/commercial/warehouses/", "source": "landing:direct"}
+8/8 passed

@@ -1,0 +1,14 @@
+before consent: banner visible=True, gtag loaded=0, stats sent=0
+after consent: gtag script requested=1, gtag executed=True, stats sent=1
+/: HTTP 200, styles+images ok=True
+/nl/: HTTP 200, styles+images ok=True
+/fr/diaspora/manage/: HTTP 200, styles+images ok=True
+/commercial/warehouses/: HTTP 200, styles+images ok=True
+/contact/: HTTP 200, styles+images ok=True
+/guides/warehouse-near-tanger-med/: HTTP 200, styles+images ok=True
+/404-test-missing/: HTTP 404, styles+images ok=True
+390px: 72 production pages loaded (HTTP 200, no overflow, styles and images OK)
+768px: 72 production pages loaded (HTTP 200, no overflow, styles and images OK)
+1440px: 72 production pages loaded (HTTP 200, no overflow, styles and images OK)
+CSP violations: 0; other console errors: 0
+PROD CSP TEST PASSED

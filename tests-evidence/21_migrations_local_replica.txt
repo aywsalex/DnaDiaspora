@@ -1,0 +1,19 @@
+psql:supabase/migrations/20261217_01_follow_up_pipeline.sql:37: NOTICE:  trigger "enquiries_lead_rules" for relation "dna.enquiries" does not exist, skipping
+PASS applied 20261217_01_follow_up_pipeline.sql
+PASS applied 20261217_02_notifications.sql
+PASS existing row kept, department back-filled (DnA Commercial team)
+PASS new lead defaults: First contact with the customer / 1 day / commercial
+PASS qualified without owner (refused: Lead DNA-COM-261217-0002 (status qualified) needs assigned_to, assigned_department, next_a)
+PASS qualified with owner, department, next action and date accepted
+PASS proposal stage with proposal status and value
+PASS won without revenue (refused: Lead DNA-COM-261217-0002 marked won needs won_value_mad (revenue))
+PASS won with revenue accepted
+PASS lost without reason (refused: Lead DNA-COM-261212-1001 marked lost needs outcome_reason)
+PASS invalid proposal_status (refused: new row for relation "enquiries" violates check constraint "enquiries_proposal_status_chec)
+PASS follow-up list shows the open real lead and excludes test leads: DNA-DIA-261217-0003
+PASS once-only claim (first t, repeat f)
+PASS failed send listed in dna.notification_failures
+PASS failed send can be retried once
+PASS sent message never sent again
+PASS anon cannot claim notifications (refused: permission denied for function dna_notification_claim)
+PASS migration 03 has the project ref filled in; only the Vault secret is owner-provided

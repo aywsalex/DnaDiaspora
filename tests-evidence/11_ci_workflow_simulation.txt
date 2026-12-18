@@ -1,0 +1,19 @@
+CI simulation: the workflow's run steps in a fresh clone of the final code, 2026-12-17T17:26:28Z, node v22.23.5, Pillow 13.0.0
+== actionlint
+actionlint: no problems
+
+== PAGES_TARGET=staging
+Secret scan passed: 120 files, no credentials found.
+Built staging site into dist
+Validated dist (staging): 133 files, 73 HTML pages, 66 sitemap URLs.
+All checks passed.
+Secret scan passed: 133 files, no credentials found.
+artifact: 133 files, 4.9M
+
+== PAGES_TARGET=production
+Secret scan passed: 120 files, no credentials found.
+Built prod site into dist
+Validated dist (production): 133 files, 73 HTML pages, 66 sitemap URLs.
+All checks passed.
+Secret scan passed: 133 files, no credentials found.
+artifact: 133 files, 4.9M

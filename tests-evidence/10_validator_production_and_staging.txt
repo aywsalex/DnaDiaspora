@@ -1,0 +1,30 @@
+Validated /tmp/t/prod (production): 133 files, 73 HTML pages, 66 sitemap URLs.
+  ok  required files: 68
+  ok  public file types: 133
+  ok  secret scan: 1
+  ok  obsolete email scan: 1
+  ok  mailto = Info@dnadiaspora.com: 136
+  ok  json-ld blocks: 241
+  ok  canonical: 72
+  ok  internal links and assets: 5337
+  ok  in-page anchors: 314
+  ok  hreflang pairs: 192
+  ok  sitemap URLs: 66
+  ok  robots.txt: 1
+
+All checks passed.
+
+Validated /tmp/t/staging (staging): 133 files, 73 HTML pages, 66 sitemap URLs.
+  ok  required files: 68
+  ok  public file types: 133
+  ok  secret scan: 1
+  ok  obsolete email scan: 1
+  ok  mailto = Info@dnadiaspora.com: 136
+  ok  json-ld blocks: 241
+  ok  canonical: 72
+  ok  internal links and assets: 5337
+  ok  in-page anchors: 314
+  ok  sitemap URLs: 66
+  ok  robots.txt: 1
+
+All checks passed.

@@ -1,0 +1,6 @@
+A PASS ('diaspora', 'manage') taps 2 | consent-check blocked submit: True | WA: Hallo DnA Properties, ik wil graag hulp bij het beheer van mijn woning in Marokko. []
+B PASS ('diaspora', 'acquire') taps 2 | consent-check blocked submit: True | WA: Hello DnA Properties, I would like help buying a property in Morocco. []
+C PASS ('commercial', 'showrooms') taps 2 | consent-check blocked submit: True | WA: Hello DnA Commercial, I am looking for a showroom and would like to discuss my requirements. []
+D PASS ('commercial', 'warehouses') taps 1 | consent-check blocked submit: True | WA: Hello DnA Commercial, I am looking for a warehouse and would like to discuss my requirements. []
+E PASS ('corporate', 'expat-housing') taps 2 | consent-check blocked submit: True | WA: Hello DnA Corporate, our company is looking for accommodation for employees in Morocco. []
+F PASS ('corporate', 'market-entry') taps 2 | consent-check blocked submit: True | WA: Hello DnA Corporate, our company is planning to establish operations in Morocco. []

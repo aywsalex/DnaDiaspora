@@ -1,0 +1,27 @@
+Backend check, production Supabase project ziczsslkzkudxaueqizn, 17 Dec 2026 ~15:43 UTC
+
+1. Browser submission from the staging build (local server, project path /dnadiaspora/):
+   The request left the browser (CSP allowed connect-src to the Supabase URL), but this build environment's
+   network does not allow supabase.co, so it was refused. The form showed the honest error message
+   "No connection to our server ... WhatsApp · Info@dnadiaspora.com" and NO success message. Expected behaviour.
+   -> A browser submission over the internet must be repeated on the real GitHub Pages staging URL (DEPLOYMENT.md, B4).
+
+2. Same RPC called directly as the public `anon` role (the role the website's publishable key uses):
+   first call  -> {"ok":true,"reference":"DNA-COM-261217-1014"}
+   repeat call (same submission_id) -> {"ok":true,"duplicate":true,"reference":"DNA-COM-261217-1014"}
+   stored row: division=commercial, service=warehouses, is_test=true, status=new
+   table now holds 14 rows, all 14 is_test=true (no real customer data)
+
+3. Public access rights (anon role):
+   USAGE on schema dna: false; SELECT/UPDATE/DELETE on dna.enquiries: false
+   -> website visitors cannot read or change other customers' enquiries; they can only call
+      dna_submit_enquiry and dna_track (intended public write path, both SECURITY DEFINER with validation,
+      honeypot, rate limit 8/hour per IP hash).
+
+4. Supabase security advisor (17 Dec 2026): for DnA objects only the expected items appear
+   (RLS on with no policies = deny-all for dna.enquiries/dna.events; dna_submit_enquiry/dna_track callable by anon = intended).
+   Other findings concern the separate Contessa CRM tables/functions in the same project and are outside this website.
+
+5. CORS / auth: the site calls only PostgREST RPC with the publishable key. Supabase's REST API accepts browser
+   requests from any origin, so no allowed-origin change is needed for dnadiaspora.com. The site uses no Supabase Auth,
+   so Site URL / redirect URLs are not used.

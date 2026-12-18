@@ -1,0 +1,16 @@
+{
+  "name": "dnadiaspora",
+  "version": "10.0.0",
+  "private": true,
+  "description": "DnA Properties website (dnadiaspora.com): static site generator, GitHub Pages deployment, Supabase backend sources.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node source/build.mjs dist prod",
+    "build:staging": "node source/build.mjs dist staging",
+    "validate": "node scripts/validate.mjs dist",
+    "validate:staging": "node scripts/validate.mjs dist --staging",
+    "secrets": "node scripts/secret-scan.mjs",
+    "check": "node scripts/secret-scan.mjs && node source/build.mjs dist prod && node scripts/validate.mjs dist && node scripts/secret-scan.mjs dist"
+  }
+}

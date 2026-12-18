@@ -1,0 +1,60 @@
+Validated /tmp/neg (production): 133 files, 72 HTML pages, 66 sitemap URLs.
+  ok  required files: 67
+  ok  public file types: 132
+  ok  secret scan: 1
+  ok  obsolete email scan: 1
+  ok  mailto = Info@dnadiaspora.com: 134
+  ok  json-ld blocks: 237
+  ok  canonical: 70
+  ok  internal links and assets: 5229
+  ok  in-page anchors: 311
+  ok  hreflang pairs: 187
+  ok  sitemap URLs: 64
+  ok  robots.txt: 1
+
+VALIDATION FAILED: 44 problem(s)
+  [required] missing fr/corporate/relocation/index.html
+  [private file] .htaccess must not be published
+  [secret] assets/app.js: Supabase secret key
+  [obsolete email] about/index.html contains /contessa[\W_]*management/i
+  [json-ld] about/index.html: email [old address]
+  [canonical] nl/index.html: canonical https://dnadiaspora.com/ is not https://dnadiaspora.com/nl/
+  [link] corporate/relocation/index.html -> https://dnadiaspora.com/fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] corporate/relocation/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] corporate/relocation/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] diaspora/index.html -> /contactx/ (no contactx/index.html)
+  [link] diaspora/index.html -> /contactx/ (no contactx/index.html)
+  [link] diaspora/index.html -> /contactx/ (no contactx/index.html)
+  [link] fr/about/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/commercial/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/commercial/industrial/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/commercial/retail-offices/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/commercial/showrooms/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/commercial/warehouses/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/contact/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/cookies/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/corporate/corporate-leases/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/corporate/expat-housing/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/corporate/expat-housing/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/corporate/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/corporate/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/corporate/market-entry/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/credits/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/diaspora/acquire/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/diaspora/care/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/diaspora/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/diaspora/manage/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/diaspora/works/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/guides/housing-project-team-tangier/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/guides/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/guides/warehouse-near-tanger-med/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] fr/privacy/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] nl/corporate/relocation/index.html -> https://dnadiaspora.com/fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] nl/corporate/relocation/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [link] nl/corporate/relocation/index.html -> /fr/corporate/relocation/ (no fr/corporate/relocation/index.html)
+  [hreflang] corporate/relocation/index.html: fr -> https://dnadiaspora.com/fr/corporate/relocation/ does not exist
+  [hreflang] nl/corporate/relocation/index.html: fr -> https://dnadiaspora.com/fr/corporate/relocation/ does not exist
+  [sitemap] https://dnadiaspora.com/nl/ canonical differs
+  [sitemap] https://dnadiaspora.com/fr/corporate/relocation/ has no page
+exit code: 1 (expected 1; injected faults: broken link, old company email, fake secret key, .htaccess file, missing page, wrong canonical)

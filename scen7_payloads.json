@@ -1,0 +1,159 @@
+[
+ {
+  "submission_id": "cf8cf476-fe9d-471d-90fb-bcf351702ddb",
+  "division": "diaspora",
+  "service": "manage",
+  "lang": "nl",
+  "name": "Jan de Vries",
+  "email": "jan@example.nl",
+  "phone": "",
+  "company": null,
+  "country": null,
+  "details": {
+   "location": "Tanger"
+  },
+  "message": "Appartement in Malabata, verhuur en beheer gewenst.",
+  "preferred_contact": "email",
+  "consent": true,
+  "page": "/nl/index.html",
+  "attribution": {
+   "landing": "/nl/index.html",
+   "referrer": "",
+   "channel": "direct",
+   "firstView": true
+  },
+  "website": "",
+  "is_test": true
+ },
+ {
+  "submission_id": "03e52fcc-6ad4-46f2-90ee-03d276622212",
+  "division": "diaspora",
+  "service": "acquire",
+  "lang": "en",
+  "name": "Karim B.",
+  "email": "",
+  "phone": "+31 6 1234 5678",
+  "company": null,
+  "country": null,
+  "details": {
+   "location": "Northern coast",
+   "budget_timeline": "€400k, within 12 months"
+  },
+  "message": "Villa near the coast north of Tangier.",
+  "preferred_contact": "whatsapp",
+  "consent": true,
+  "page": "/index.html",
+  "attribution": {
+   "landing": "/index.html",
+   "referrer": "",
+   "channel": "direct",
+   "firstView": true
+  },
+  "website": "",
+  "is_test": true
+ },
+ {
+  "submission_id": "ee23f29d-1ea8-432e-8687-1abcb28ffffe",
+  "division": "commercial",
+  "service": "showrooms",
+  "lang": "en",
+  "name": "Sara L.",
+  "email": "sara@example.com",
+  "phone": "",
+  "company": null,
+  "country": null,
+  "details": {
+   "location": "Tangier"
+  },
+  "message": "Showroom 300–500 m² with street visibility.",
+  "preferred_contact": "email",
+  "consent": true,
+  "page": "/index.html",
+  "attribution": {
+   "landing": "/index.html",
+   "referrer": "",
+   "channel": "direct",
+   "firstView": true
+  },
+  "website": "",
+  "is_test": true
+ },
+ {
+  "submission_id": "90e39c49-2719-4a03-9b1a-2075f59486bd",
+  "division": "commercial",
+  "service": "warehouses",
+  "lang": "en",
+  "name": "Logistics Co",
+  "email": "ops@example.com",
+  "phone": "",
+  "company": null,
+  "country": null,
+  "details": {
+   "location": "Tanger Med",
+   "budget_timeline": "Q3 2027"
+  },
+  "message": "Warehouse 5,000 m² with loading docks.",
+  "preferred_contact": "email",
+  "consent": true,
+  "page": "/commercial/warehouses/index.html",
+  "attribution": {
+   "landing": "/index.html",
+   "referrer": "",
+   "channel": "direct",
+   "firstView": true
+  },
+  "website": "",
+  "is_test": true
+ },
+ {
+  "submission_id": "2a488dbe-acb9-42e5-a4be-6d7888053b45",
+  "division": "corporate",
+  "service": "expat-housing",
+  "lang": "en",
+  "name": "HR Manager",
+  "email": "hr@example.de",
+  "phone": "",
+  "company": null,
+  "country": null,
+  "details": {
+   "location": "Tangier Free Zone",
+   "budget_timeline": "From March, 12 months"
+  },
+  "message": "Furnished housing for 15 expat engineers.",
+  "preferred_contact": "email",
+  "consent": true,
+  "page": "/index.html",
+  "attribution": {
+   "landing": "/index.html",
+   "referrer": "",
+   "channel": "direct",
+   "firstView": true
+  },
+  "website": "",
+  "is_test": true
+ },
+ {
+  "submission_id": "485ef359-aa56-4a83-8dab-67068295ecfc",
+  "division": "corporate",
+  "service": "market-entry",
+  "lang": "en",
+  "name": "Foreign Co",
+  "email": "",
+  "phone": "+44 20 7946 0000",
+  "company": null,
+  "country": null,
+  "details": {},
+  "message": "We plan to set up a sales office and assembly site.",
+  "preferred_contact": "whatsapp",
+  "consent": true,
+  "page": "/index.html",
+  "attribution": {
+   "landing": "/index.html",
+   "referrer": "",
+   "channel": "direct",
+   "firstView": true
+  },
+  "website": "",
+  "is_test": true
+ }
+]

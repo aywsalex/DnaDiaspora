@@ -1,0 +1,8 @@
+Lighthouse 12 lab test, staging build (gzip local server), 17 Dec 2026. Lab figures, not field data.
+SEO 69 is caused only by the staging build's deliberate noindex (audit is-crawlable); the production build is indexable (see 16_seo_check_production.txt).
+/ mobile {'performance': 97, 'accessibility': 100, 'best-practices': 100, 'seo': 69} LCP 2.4 s CLS 0 TBT 90 ms
+/ desktop {'performance': 100, 'accessibility': 100, 'best-practices': 100, 'seo': 69} LCP 0.7 s CLS 0.001 TBT 0 ms
+/fr/diaspora/ mobile {'performance': 100, 'accessibility': 100, 'best-practices': 100, 'seo': 69} LCP 1.8 s CLS 0.018 TBT 50 ms
+/fr/diaspora/ desktop {'performance': 100, 'accessibility': 100, 'best-practices': 100, 'seo': 69} LCP 0.4 s CLS 0.001 TBT 0 ms
+/commercial/warehouses/ mobile {'performance': 100, 'accessibility': 100, 'best-practices': 100, 'seo': 69} LCP 1.7 s CLS 0 TBT 50 ms
+/commercial/warehouses/ desktop {'performance': 100, 'accessibility': 100, 'best-practices': 100, 'seo': 69} LCP 0.4 s CLS 0.001 TBT 0 ms

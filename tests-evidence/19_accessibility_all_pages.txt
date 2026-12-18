@@ -1,0 +1,2 @@
+390px: 73/73 pages with no WCAG 2.2 A/AA violations
+1440px: 73/73 pages with no WCAG 2.2 A/AA violations

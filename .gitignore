@@ -1,0 +1,32 @@
+# Build output (GitHub Actions builds it on every push)
+dist/
+dist-*/
+
+# Secrets and local configuration: never commit
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+supabase/.temp/
+supabase/.branches/
+
+# Customer data, exports and backups
+*.csv
+*.sql.gz
+*.dump
+backups/
+exports/
+
+# Tooling
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+playwright-report/
+test-results/

@@ -1,0 +1,8 @@
+390px: 72 pages, 309 distinct internal links checked
+768px: 72 pages, 309 distinct internal links checked
+1440px: 72 pages, 309 distinct internal links checked
+en/commercial/warehouses: hreflang ['en', 'nl', 'fr', 'x-default'], form preset service=warehouses
+nl/commercial/warehouses: hreflang ['en', 'nl', 'fr', 'x-default'], form preset service=warehouses
+fr/commercial/warehouses: hreflang ['en', 'nl', 'fr', 'x-default'], form preset service=warehouses
+staging host treated as test traffic: True
+STAGING TEST PASSED: no HTTP errors, overflow, broken links/images, CSP violations or console errors

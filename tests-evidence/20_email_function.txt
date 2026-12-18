@@ -1,0 +1,35 @@
+PASS  refuses to run without configuration
+PASS  refuses a weak secret
+PASS  wrong secret → 401
+PASS  GET → 405
+PASS  non-JSON content type → 415
+PASS  non-insert payload → 400
+PASS  invalid reference → 400
+PASS  no email sent so far
+PASS  EN: internal + customer sent
+PASS  internal → Info@dnadiaspora.com, reply-to customer
+PASS  internal subject format  · [DnA Diaspora] New Property Enquiry — DNA-DIA-261217-3001
+PASS  customer: from/reply-to Info@dnadiaspora.com
+PASS  customer EN subject
+PASS  customer contains name, reference, division, service, requirements
+PASS  customer message HTML-escaped
+PASS  no unapproved promises (free, 24h, working day, guarantee)
+PASS  idempotency keys set
+PASS  repeat webhook sends nothing
+PASS  NL customer subject + service name
+PASS  Commercial internal subject
+PASS  FR customer subject + service name
+PASS  Corporate internal subject
+PASS  FR text has all three next steps
+PASS  phone-only: internal sent, customer skipped
+PASS  test enquiry without DNA_TEST_EMAIL: nothing sent
+PASS  test enquiry with DNA_TEST_EMAIL: internal to test inbox with [TEST], no customer email
+PASS  optional departmental inbox override
+PASS  retry after 500 and network error succeeds  · [{"kind":"customer","status":"sent","attempts":1},{"kind":"internal","status":"sent","attempts":3}]
+PASS  permanent failure logged and reported (502)
+PASS  failure visible in dna.notification_failures
+PASS  retry of failed notification sends exactly once
+PASS  daily digest to Info@dnadiaspora.com  · [DnA Properties] Follow-ups due — 2026-12-17 (1)
+PASS  digest not sent twice on the same day
+
+33 passed, 0 failed
