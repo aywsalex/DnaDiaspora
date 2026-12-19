@@ -24,7 +24,7 @@ npm run build:staging    # staging build (relative links, noindex) for <account>
 npm run validate         # checks dist/: pages, links, canonicals, hreflang, sitemap, JSON-LD, emails, secrets
 npm run check            # secret scan + production build + validation (same as CI)
 ```
-Configuration: `config/site.config.json` and GitHub variables `PAGES_TARGET`, `GA4_MEASUREMENT_ID` (see `config/CONFIGURATION.md`).
+Configuration: `config/site.config.json` and the GitHub variable `GA4_MEASUREMENT_ID` (the staging/production build is chosen automatically from the Pages address) (see `config/CONFIGURATION.md`).
 
 Public values in the site: Supabase URL and the **publishable** key only. Service-role keys, Resend keys, webhook
 secrets and database passwords are never stored here; CI fails if one appears.

@@ -748,6 +748,8 @@ fs.cpSync(path.join(path.dirname(new URL(import.meta.url).pathname), 'assets'), 
 if (MODE !== 'preview') write('.nojekyll', '');
 
 // robots + sitemap
+// IndexNow ownership file (production only): lets Bing and other IndexNow engines verify our update pings.
+if (MODE === 'prod' && /^[a-f0-9]{32}$/.test(CONFIG.indexNowKey || '')) write(`${CONFIG.indexNowKey}.txt`, CONFIG.indexNowKey);
 write('robots.txt', MODE === 'staging'
   ? '# DnA Properties staging copy: not for search engines. Production: https://dnadiaspora.com/\nUser-agent: *\nDisallow: /\n'
   : `# DnA Properties\nUser-agent: *\nAllow: /\nDisallow: /*?test=1\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);

@@ -4,7 +4,7 @@ export const SVC = {
   en: {
     labels: { forYou: 'This service is for you if', practical: 'Practical checklist', area: 'Where we work', related: 'Related services', backTo: 'All {division} services', faq: 'Frequently asked questions', process: 'How it works', start: 'Start your request', includes: 'What is included' },
     acquire: {
-      title: 'Buying property in Morocco from abroad | DnA Diaspora',
+      title: 'Property buying agent in Morocco for buyers abroad | DnA Diaspora',
       desc: 'Independent help to find, check and buy a home in Tangier and Northern Morocco while you live in Europe. Notary coordination and safe payment steps.',
       h1: 'Buy property in Morocco with an independent adviser',
       intro: 'You live in Europe and want to buy a home in Tangier or the north. We search, check the papers and coordinate the purchase with the notary, so you only sign when everything is clear.',
@@ -75,7 +75,7 @@ export const SVC = {
     },
     industrial: {
       title: 'Industrial property in Morocco: Tangier and the north | DnA',
-      desc: 'Search for factories, workshops and industrial land in Tangier, the Free Zone, Tanger Automotive City and the north, matched to your production needs.',
+      desc: 'Factory rental and purchase, workshops and industrial land in Tangier, the Free Zone, Tanger Automotive City and the north, matched to your production needs.',
       h1: 'Industrial property in Tangier and Northern Morocco',
       intro: 'Production sites need the right power, height, permits and workforce access. We help you define the requirement, search across the industrial zones of the north and compare options side by side.',
       forYou: ['You are setting up or expanding production in Morocco', 'You are comparing the Free Zone, Automotive City and other industrial areas', 'You need building, land or both'],

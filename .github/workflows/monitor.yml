@@ -1,0 +1,27 @@
+# Daily check of the live website. If anything is wrong (site down, robots.txt blocking Google,
+# sitemap broken, a page set to noindex, wrong canonical, missing page, backend unreachable),
+# the run fails and GitHub emails the repository owner.
+name: Monitor dnadiaspora.com
+
+on:
+  schedule:
+    - cron: '17 5 * * *'   # every day 05:17 UTC (06:17 Morocco winter time)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  live-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          sparse-checkout: |
+            scripts
+            config
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Check the live site
+        run: node scripts/live-check.mjs

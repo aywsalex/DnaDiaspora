@@ -392,7 +392,7 @@ export const SVC_FR = {
     related: ['manage', 'works'],
   },
   manage: {
-    title: 'Gestion immobilière à Tanger pour propriétaires à l’étranger | DnA',
+    title: 'Gestion locative et immobilière à Tanger depuis l’étranger | DnA',
     desc: 'Gestion immobilière et locative à Tanger pour les propriétaires vivant en Europe : locataires, loyers, réparations et relevés mensuels.',
     h1: 'Gestion immobilière à Tanger pour les propriétaires à l’étranger',
     intro: 'Votre appartement ou votre maison au Maroc doit être loué, entretenu et payé à temps pendant que vous êtes en Europe. Nous gérons locataires, loyers, factures et réparations, et vous rendons compte chaque mois.',
@@ -473,7 +473,7 @@ export const SVC_FR = {
   },
   industrial: {
     title: 'Hangar et local industriel à Tanger et dans le Nord | DnA',
-    desc: 'Recherche d’usines, d’ateliers, de hangars et de terrains industriels à Tanger, en Zone Franche, à Tanger Automotive City et dans le Nord du Maroc.',
+    desc: 'Location ou achat d’usines, d’ateliers, de hangars et de terrains industriels à Tanger, en Zone Franche, à Tanger Automotive City et dans le Nord du Maroc.',
     h1: 'Hangar et local industriel à Tanger et dans le Nord',
     intro: 'Un site de production demande la bonne puissance électrique, la bonne hauteur, les autorisations et un accès pour le personnel. Nous vous aidons à définir le besoin, cherchons dans les zones industrielles du Nord et comparons les options côte à côte.',
     forYou: ['Vous créez ou agrandissez une production au Maroc', 'Vous comparez la Zone Franche, Automotive City et d’autres zones industrielles', 'Vous cherchez un bâtiment, un terrain ou les deux'],

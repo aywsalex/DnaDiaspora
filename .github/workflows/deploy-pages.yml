@@ -1,14 +1,11 @@
-# Builds, validates and deploys dnadiaspora.com to GitHub Pages.
+# Builds, validates and deploys dnadiaspora.com to GitHub Pages, then checks the live site.
 #
-# Which build is deployed is controlled by the repository variable PAGES_TARGET
-# (Settings > Secrets and variables > Actions > Variables):
-#   staging    (default) relative links + noindex, for https://<account>.github.io/<repo>/ before the domain is connected
-#   production absolute links for https://dnadiaspora.com/, set only during the DNS cutover (DEPLOYMENT.md, phase C)
-# Optional variable GA4_MEASUREMENT_ID (G-XXXXXXXXXX) switches on Google Analytics in the production build
-# (it overrides production.ga4MeasurementId in config/site.config.json; staging builds never use it).
-#
-# Pull requests are built and validated but never deployed.
-# Action versions checked against the actions/* release pages on 17 Dec 2026.
+# The build target is chosen automatically from the GitHub Pages address:
+#   custom domain dnadiaspora.com  -> production build (indexable, absolute links)
+#   <account>.github.io/<repo>/    -> staging build (noindex, relative links)
+# so a staging build can no longer be published on the live domain by a mis-set variable.
+# Optional repository variable GA4_MEASUREMENT_ID (G-XXXXXXXXXX) switches on Google Analytics in production.
+# Pull requests are built and validated as production but never deployed.
 
 name: Deploy DnA Properties
 
@@ -22,7 +19,6 @@ on:
 permissions:
   contents: read
 
-# One deployment at a time; a running production deployment is allowed to finish.
 concurrency:
   group: github-pages
   cancel-in-progress: false
@@ -30,8 +26,11 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    env:
-      TARGET: ${{ vars.PAGES_TARGET == 'production' && 'production' || 'staging' }}
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      target: ${{ steps.target.outputs.target }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -52,25 +51,39 @@ jobs:
       - name: Scan repository for committed secrets
         run: node scripts/secret-scan.mjs
 
+      - name: Configure GitHub Pages
+        id: pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v6
+
+      - name: Choose build target from the Pages address
+        id: target
+        env:
+          PAGES_URL: ${{ steps.pages.outputs.base_url }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = "pull_request" ] || echo "$PAGES_URL" | grep -Eq '^https?://(www\.)?dnadiaspora\.com/?$'; then
+            echo "target=production" >> "$GITHUB_OUTPUT"; T=production
+          else
+            echo "target=staging" >> "$GITHUB_OUTPUT"; T=staging
+          fi
+          echo "Pages address: ${PAGES_URL:-n/a (pull request)} -> $T build"
+
       - name: Build production website
-        if: env.TARGET == 'production'
+        if: steps.target.outputs.target == 'production'
         env:
           GA4_ID: ${{ vars.GA4_MEASUREMENT_ID }}
         run: node source/build.mjs dist prod
 
       - name: Build staging website
-        if: env.TARGET != 'production'
+        if: steps.target.outputs.target == 'staging'
         run: node source/build.mjs dist staging
 
       - name: Validate website (blocks deployment on failure)
-        run: node scripts/validate.mjs dist ${{ env.TARGET != 'production' && '--staging' || '' }}
+        run: node scripts/validate.mjs dist ${{ steps.target.outputs.target == 'staging' && '--staging' || '' }}
 
       - name: Scan built website for secrets
         run: node scripts/secret-scan.mjs dist
-
-      - name: Configure GitHub Pages
-        if: github.event_name != 'pull_request'
-        uses: actions/configure-pages@v6
 
       - name: Upload website artifact
         if: github.event_name != 'pull_request'
@@ -84,6 +97,7 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       pages: write
       id-token: write
     environment:
@@ -93,3 +107,28 @@ jobs:
       - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v5
+
+      - name: Checkout scripts for live checks
+        if: needs.build.outputs.target == 'production'
+        uses: actions/checkout@v6
+        with:
+          sparse-checkout: |
+            scripts
+            config
+
+      - name: Check the live site (fails the run if production is broken)
+        if: needs.build.outputs.target == 'production'
+        env:
+          RETRY_SECONDS: '600'
+        run: node scripts/live-check.mjs
+
+      - name: Notify Bing and other IndexNow engines of the pages
+        if: needs.build.outputs.target == 'production'
+        continue-on-error: true
+        run: |
+          KEY=$(jq -r .indexNowKey config/site.config.json)
+          curl -fsS https://dnadiaspora.com/sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//' | jq -R . | jq -s . > urls.json
+          jq -n --arg k "$KEY" --slurpfile u urls.json \
+            '{host:"dnadiaspora.com", key:$k, keyLocation:("https://dnadiaspora.com/"+$k+".txt"), urlList:$u[0]}' > indexnow.json
+          curl -sS -o /dev/null -w "IndexNow answered HTTP %{http_code} for $(jq length urls.json) URLs\n" \
+            -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' --data @indexnow.json

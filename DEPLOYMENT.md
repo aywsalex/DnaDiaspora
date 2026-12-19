@@ -34,14 +34,14 @@ All owner-set values: `config/site.config.json` (public) and `config/secrets.tem
 | 1 | `actions/checkout@v6` | – |
 | 2 | `actions/setup-node@v6` (Node 22), `actions/setup-python@v6` (3.12), Pillow 13.0.0 | install fails |
 | 3 | `scripts/secret-scan.mjs` on every tracked file | a Supabase secret/service-role key, Resend key, GitHub token, private key, DB URL with password, Google API key, or a committed `.env` is found |
-| 4 | build: `prod` if variable `PAGES_TARGET=production`, otherwise `staging`; `GA4_MEASUREMENT_ID` variable passed to production only | build error, invalid GA4 ID, secret key placed in the public config |
+| 4 | build: `prod` when the Pages address is dnadiaspora.com (read with `configure-pages`), otherwise `staging`; `GA4_MEASUREMENT_ID` variable passed to production only | build error, invalid GA4 ID, secret key placed in the public config |
 | 5 | `scripts/validate.mjs` | missing required page (home, contact, about, privacy, cookies, 3 divisions, 12 services × 3 languages, guides, 404); file type that must not be public; secret; old company email; bad doctype/`lang`/`<title>`; missing description; canonical ≠ own URL; duplicate title/description; broken internal link, image, CSS, JS or `#anchor`; invalid JSON-LD or wrong email in it; non-reciprocal hreflang / missing x-default; sitemap URL without page, noindex in sitemap, indexable page missing from sitemap; wrong robots.txt; production page with noindex or without CSP; staging page without noindex or loading assets from the production domain |
 | 6 | secret scan on the built `dist/` | as step 3 |
 | 7 | `actions/configure-pages@v6`, `actions/upload-pages-artifact@v5` (includes `.nojekyll`) | not on pull requests |
 | 8 | `actions/deploy-pages@v5`, environment `github-pages` | only on `main`, never on pull requests |
 
 Approval control (private repository on GitHub Pro/Team): environment `github-pages` limited to branch `main`, a
-ruleset on `main`, and production activated only by the owner setting `PAGES_TARGET=production`. "Required reviewers"
+ruleset on `main`, and production chosen only when the custom domain dnadiaspora.com is set in Pages. After each production deployment `scripts/live-check.mjs` checks the live site (robots, sitemap, all 66 pages indexable with correct canonical, real 404, IndexNow key, backend reachable) and fails the run if anything is wrong; `.github/workflows/monitor.yml` repeats it daily. Deployments also notify Bing/IndexNow of the sitemap URLs. "Required reviewers"
 is available only on public repositories (or Enterprise).
 
 Fault-detection proof: `tests-evidence/15_validator_blocks_faults.txt` (6 injected faults → exit code 1, deployment stopped).

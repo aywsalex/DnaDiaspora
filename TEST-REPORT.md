@@ -17,7 +17,7 @@ before the custom domain is connected. Calls to Supabase and Google were answere
 | Same validator, staging rules (noindex everywhere, robots disallow all, no production-domain assets) | staging | **pass** | 10 |
 | Validator blocks bad builds (6 planted faults: broken link, old company email, fake secret key, `.htaccess`, missing page, wrong canonical) | test copy | **pass**: all 6 detected, exit code 1 → deployment stopped | 15 |
 | Secret scan of repository and built site | both | **pass**: 0 credentials; a planted key and a real-looking `RESEND_API_KEY=` value are detected | 11 |
-| Workflow steps in a fresh clone (both `PAGES_TARGET` values) + `actionlint` | both | **pass** | 11 |
+| Workflow steps in a fresh clone (staging and production targets) + `actionlint` | both | **pass** | 11 |
 
 ## Website
 

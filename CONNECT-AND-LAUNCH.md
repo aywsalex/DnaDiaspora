@@ -20,7 +20,7 @@ Your GitHub account: `aywsalex` · repository: `aywsalex/dnadiaspora` (already c
    a GitHub Pages site only on a paid plan (GitHub Pro for a personal account, Team for an organisation). Compare plans:
    https://github.com/pricing. On Pro/Team, GitHub's "required reviewers" approval button is only for public repositories,
    so your approval control is: only you can change the `main` branch (point 7), and production only goes live when you
-   switch `PAGES_TARGET` (step 5).
+   connect the custom domain (step 4). The build type is chosen automatically from the Pages address.
 2. **Install GitHub Desktop** (simplest way to upload everything, including hidden files): https://desktop.github.com
 3. **Upload into your existing repository `aywsalex/dnadiaspora`.** Unzip the package.
    - *GitHub Desktop:* File → **Clone repository** → `aywsalex/dnadiaspora` → choose a folder. Copy **everything inside**
@@ -31,8 +31,6 @@ Your GitHub account: `aywsalex` · repository: `aywsalex/dnadiaspora` (already c
    - If the repository already has files (e.g. a README created by GitHub), use the GitHub Desktop way.
 4. **Enable GitHub Pages through Actions.** Repository → **Settings → Pages → Build and deployment → Source: GitHub Actions**.
    Docs: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
-5. **Set the variable for staging.** Settings → **Secrets and variables → Actions → Variables** → New repository variable:
-   `PAGES_TARGET` = `staging`. (No GitHub *secrets* are needed. The site contains only public values.)
 6. **Run the deployment.** Repository → **Actions** → "Deploy DnA Properties" → **Run workflow** (branch `main`).
    If the first automatic run failed because Pages was not yet enabled, simply run it again.
    Green ✓ = published. Red ✗ = nothing was published; open the run and the failed step shows the reason
@@ -120,7 +118,7 @@ dnadiaspora.com → **DNS** (Squarespace help: search "Adding custom DNS records
    CNAME `www` → `aywsalex.github.io`.
 4. **Do not touch** MX `smtp.google.com`, TXT `v=spf1 include:_spf.google.com ~all`, TXT `google._domainkey`,
    the GitHub / Google / Resend verification records, or the nameservers.
-5. **Switch GitHub to the production build:** repository → Settings → Variables → `PAGES_TARGET` = `production` →
+5. **Publish the production build:** (chosen automatically once the custom domain is set) →
    Actions → Run workflow. (The production build uses absolute links for dnadiaspora.com, so the github.io address
    will look unstyled from now on; that is expected.)
 6. **Check propagation:** https://dns.google/resolve?name=dnadiaspora.com&type=A shows the four `185.199.x.153`;

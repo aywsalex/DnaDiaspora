@@ -7,7 +7,7 @@ Step numbers refer to CONNECT-AND-LAUNCH.md.
 |---|---|---|---|
 | 1 | GitHub account + paid plan that allows Pages on a private repository (Pro or Team) | 1.1 | ☐ |
 | 2 | Upload `repository/` into the existing private repository `aywsalex/dnadiaspora` | 1.2–1.3 | ☐ |
-| 3 | Settings → Pages → Source: GitHub Actions; variable `PAGES_TARGET=staging`; run workflow | 1.4–1.6 | ☐ |
+| 3 | Settings → Pages → Source: GitHub Actions; run workflow | 1.4–1.6 | ☐ |
 | 4 | Protect `main` and the `github-pages` environment | 1.7 | ☐ |
 | 5 | Review the staging site on phone and computer | 1.8–1.9 | ☐ |
 | 6 | Supabase: staging test enquiry, backup, approve + apply migrations 01 and 02 | 2.1–2.4 | ☐ |
@@ -17,7 +17,7 @@ Step numbers refer to CONNECT-AND-LAUNCH.md.
 | 10 | Apply migration 03; test notifications | 3.5–3.6 | ☐ |
 | 11 | DMARC monitoring record (`p=none`) | 3.7 | ☐ |
 | 12 | GitHub domain verification TXT + custom domain | 4 | ☐ |
-| 13 | **Approve and do the DNS cutover** (Netlify records → GitHub records; mail untouched); `PAGES_TARGET=production` | 5.1–5.5 | ☐ |
+| 13 | **Approve and do the DNS cutover** (Netlify records → GitHub records; mail untouched); then run the workflow (production build is chosen automatically) | 5.1–5.5 | ☐ |
 | 14 | Propagation, Enforce HTTPS, root + www, email still works | 5.6–5.9 | ☐ |
 | 15 | Search Console: verify, sitemap, request indexing | 6 | ☐ |
 | 16 | GA4: measurement ID into GitHub variable, key event `generate_lead` | 7 | ☐ |

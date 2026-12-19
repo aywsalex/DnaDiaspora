@@ -1,26 +1,23 @@
 {
   "_readme": "PUBLIC website configuration. Everything here ends up in the public website and is safe to publish. Secrets never go here: see config/secrets.template.env. Full explanation: config/CONFIGURATION.md",
-
   "github": {
     "account": "aywsalex",
     "repository": "dnadiaspora"
   },
-
   "contactEmail": "Info@dnadiaspora.com",
-
   "supabase": {
     "url": "https://ziczsslkzkudxaueqizn.supabase.co",
     "publishableKey": "sb_publishable_87tciNmtrnH63ANTPwMz5A_ZSDT-EZK"
   },
-
   "production": {
     "origin": "https://dnadiaspora.com",
     "ga4MeasurementId": "",
     "bookingUrl": ""
   },
-
   "staging": {
     "_note": "Staging never loads Google Analytics, is noindex/nofollow, blocks crawlers in robots.txt, and every enquiry from it is stored with is_test=true. Nothing in this section is used by the production build.",
     "address": "https://aywsalex.github.io/dnadiaspora/"
-  }
+  },
+  "indexNowKey": "b5c5f285c349ae8a887c5e4d8a2d2329",
+  "_indexNowNote": "Public key for IndexNow (Bing, Yandex, Seznam, Naver). Published at /<key>.txt so search engines can verify pings. Not a secret."
 }

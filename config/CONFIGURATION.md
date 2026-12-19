@@ -16,7 +16,8 @@ repository variables. **Secret** values must never reach GitHub or the website. 
 | Supabase public key | `sb_publishable_…` (publishable key) | public | `config/site.config.json` → `supabase.publishableKey`. The build refuses to run if a secret key is put here | done |
 | GA4 measurement ID | `G-XXXXXXXXXX` | public | **GitHub → Settings → Secrets and variables → Actions → Variables → `GA4_MEASUREMENT_ID`** (preferred, no file edit), or `config/site.config.json` → `production.ga4MeasurementId` | Owner, step 7 |
 | Booking link (optional) | e.g. a Google Calendar appointment page | public | `config/site.config.json` → `production.bookingUrl` (empty = no button). Adds "Book a consultation" to the contact page in 3 languages, tracked as `booking_click` | Owner, optional |
-| Which build GitHub deploys | `staging` or `production` | public | GitHub variable `PAGES_TARGET` | Owner, steps 1 and 5 |
+| Which build GitHub deploys | `staging` or `production` | public | automatic: production when the Pages custom domain is dnadiaspora.com | automatic |
+| IndexNow key | `b5c5f285…` (32 hex) | public | `config/site.config.json` → `indexNowKey` | done |
 | Resend API key | `re_…` | **secret** | Supabase → Edge Functions → Secrets → `RESEND_API_KEY` | Owner, step 3 |
 | Notification webhook secret | 24+ random characters | **secret** | Supabase function secret `NOTIFY_WEBHOOK_SECRET` **and** the same value in Supabase Vault as `notify_webhook_secret` | Owner, step 2 |
 | Notification recipient / reply-to / sender | `Info@dnadiaspora.com` | server setting | Supabase function secrets `DNA_NOTIFICATION_EMAIL`, `DNA_REPLY_TO_EMAIL`, `DNA_FROM_EMAIL` (template pre-filled) | Owner, step 2 |
@@ -35,5 +36,5 @@ repository variables. **Secret** values must never reach GitHub or the website. 
 | Enquiries | stored as real leads (unless `?test=1`) | always stored with `is_test=true` (host is not dnadiaspora.com) |
 | Statistics | after consent | never recorded |
 
-GitHub chooses the build from the `PAGES_TARGET` variable. The validator refuses a production build that contains
+The workflow chooses the build from the GitHub Pages address (custom domain → production). The validator refuses a production build that contains
 `noindex, nofollow`, or a staging build that lacks it. A GA4 ID cannot reach a staging build.
