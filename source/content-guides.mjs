@@ -9,6 +9,13 @@ const TMTAC = ['Tanger Med: Tanger Automotive City', 'https://www.tangermed.ma/?
 const ATAL = ['Atalayar: ZF Friedrichshafen locates in Tanger Automotive City', 'https://www.atalayar.com/en/articulo/economy-and-business/zf-friedrichshafen-locates-in-tanger-automotive-city/20240416190000198853.html'];
 const WIKI = ['Wikipedia: Tanger Med', 'https://en.wikipedia.org/wiki/Tanger-Med'];
 
+const TM_CLUSTERS = ['Tanger Med: industrial clusters (Tanger Med Zones)', 'https://www.tangermed.ma/en/industrial-clusters/'];
+const OBG_TANGIER = ['Oxford Business Group: Tangiers-T\u00e9touan industrial network', 'https://oxfordbusinessgroup.com/reports/morocco/2014-report/economy/a-thriving-city-tangiers-tetouans-sprawling-industrial-network-sprang-up-in-a-decade'];
+const MEDIAS_6712 = ['M\u00e9dias24: loi 67-12 sur les baux d\u2019habitation', 'https://medias24.com/2013/08/02/adoption-du-projet-de-loi-regissant-les-rapports-contractuels-entre-bailleurs-et-locataires/'];
+const ADALA_0703 = ['Adala (minist\u00e8re de la Justice): loi 07-03 sur la r\u00e9vision du loyer (PDF)', 'https://adala.justice.gov.ma/api/uploads/2024/03/05/R%C3%A9vision%20du%20montant%20du%20loyer-1709645854228.pdf'];
+const BLADI_DGI = ['Bladi.net: le guide fiscal 2026 de la DGI pour les MRE et les loyers', 'https://www.bladi.net/etes-mre-louez-maroc-change-loyers-janvier-2027,125472.html'];
+const ABN_BOX3 = ['ABN AMRO: vakantiehuis in het buitenland en box 3', 'https://www.abnamro.nl/nl/prive/speciaal-voor/preferred-banking/vermogensvragen/vakantiehuis-belastingaangifte.html'];
+
 export const GUIDES = {
   'buying-property-morocco-from-abroad': {
     service: ['diaspora', 'acquire'], date: '2026-12-17',
@@ -111,6 +118,96 @@ export const GUIDES = {
         ['Comment DnA vous aide', ['DnA Corporate cherche des logements meublés adaptés à votre budget et aux trajets, les vérifie selon votre standard, prépare la remise des clés et reste l’interlocuteur local pour les réparations. Nous travaillons avec les conseillers qui gèrent les visas et permis de travail ; nous ne les gérons pas nous-mêmes.']],
       ],
       sources: [UPPLY, TMTAC, ATAL, WIKI], cta: 'Demander un logement pour mes collaborateurs',
+    },
+  },
+  'manage-property-morocco-from-abroad': {
+    service: ['diaspora', 'manage'], date: '2026-12-19',
+    en: {
+      title: 'Managing your property in Morocco from abroad | DnA Diaspora',
+      desc: 'How to manage a home in Tangier or Northern Morocco while living in Europe: letting under Moroccan law, tax, empty homes, repairs and remote reporting.',
+      h1: 'Managing your property in Morocco from abroad',
+      intro: 'Many Moroccans living in Europe own a home in Morocco that stands empty most of the year or is let. Managing it at a distance works when three things are settled: a clear decision on how the home is used, contracts and taxes in order, and someone on the spot who really checks.',
+      sections: [
+        ['Decide first how the home will be used', ['Leaving it empty, letting it long term or using it yourself now and then each need a different set-up. A long-term let brings income but limits your own use. An empty home stays available but needs regular visits. Decide before you look for a tenant or buy furniture.']],
+        ['Letting: a written lease and the three-year rule', ['Residential lettings in Morocco fall under Law 67-12. Landlord and tenant can agree how the rent is reviewed, but an increase is only possible three years after the lease starts or after the last court-ordered review, and the increase is capped by law. Put the rent, deposit, condition of the home (with photos) and who pays which costs in writing from the start.']],
+        ['Tax in Morocco', ['Rent from a property in Morocco is taxable in Morocco. According to the tax guide of Morocco\u2019s tax authority (DGI) for Moroccans living abroad, rental income receives a 40% flat deduction before the progressive scale applies. Owners also have an annual filing obligation. The rules change regularly, so have your situation checked by a tax adviser.']],
+        ['Tax where you live', ['Your country of residence may also require you to declare this income or the property. Tax treaties between Morocco and most European countries prevent double taxation, but how they apply depends on your situation: ask an adviser in your country.']],
+        ['Empty homes: prevent damage and unwanted occupants', ['Dutch public broadcaster NOS has reported on empty homes of Moroccans in Europe being taken over by others. Practical measures that help:'], ['Regular inspections with photos and a short report', 'Water, gas and electricity switched off safely or checked', 'Locks, windows and roof checked after storms or heavy rain', 'Title deed and bills (water, electricity, taxes) in order and kept', 'One fixed local contact known to the neighbours and the building manager']],
+        ['Repairs and payments at a distance', ['Approve repairs only after a quote with photos, pay by bank transfer and ask for proof that the work is finished. A monthly statement of income, costs and visits avoids surprises.']],
+        ['How DnA helps', ['DnA Diaspora manages homes in Tangier and Northern Morocco for owners in Europe: finding tenants and drawing up leases, collecting rent, arranging and checking repairs, inspecting empty homes and sending a monthly report. For tax we work with your adviser; we do not give tax advice.']],
+      ],
+      sources: [MEDIAS_6712, ADALA_0703, BLADI_DGI, NOS], cta: 'Request a property management call',
+    },
+    nl: {
+      title: 'Woning in Marokko beheren vanuit Nederland: zo doet u dat | DnA',
+      desc: 'Uw huis of appartement in Marokko beheren vanuit Nederland of België: verhuren volgens de wet, belasting in Marokko en Nederland, leegstand en onderhoud.',
+      h1: 'Uw woning in Marokko beheren vanuit Nederland of België',
+      intro: 'Veel Marokkaanse Nederlanders en Belgen hebben een woning in Marokko die het grootste deel van het jaar leeg staat of verhuurd wordt. Beheer op afstand gaat goed als drie dingen geregeld zijn: een duidelijke keuze wat u met de woning doet, contracten en belastingen op orde, en iemand ter plaatse die echt controleert.',
+      sections: [
+        ['Kies eerst wat u met de woning wilt', ['Leeg laten, langdurig verhuren of af en toe zelf gebruiken vraagt elk iets anders. Langdurige verhuur levert inkomen op maar maakt uw eigen gebruik lastig. Leeg laten geeft vrijheid maar vraagt regelmatig toezicht. Beslis dit voordat u een huurder zoekt of meubels koopt.']],
+        ['Verhuren: een schriftelijk contract en de driejaarsregel', ['Woninghuur in Marokko valt onder wet 67-12. Huurder en verhuurder kunnen afspraken maken over aanpassing van de huur, maar een verhoging kan pas drie jaar na het sluiten van het contract of na de laatste herziening door de rechter, en de verhoging is wettelijk begrensd. Leg daarom de huurprijs, de waarborgsom, de staat van de woning (met foto\u2019s) en wie welke kosten betaalt vanaf het begin schriftelijk vast.']],
+        ['Belasting in Marokko', ['Huurinkomsten uit een woning in Marokko zijn in Marokko belast. Volgens de belastinggids van de Marokkaanse belastingdienst (DGI) voor Marokkanen in het buitenland geldt voor huurinkomsten een forfaitaire aftrek van 40% voordat het progressieve tarief wordt toegepast. Eigenaren hebben ook een jaarlijkse aangifteplicht. De regels veranderen regelmatig: laat uw situatie nakijken door een belastingadviseur.']],
+        ['Belasting in Nederland', ['Woont u in Nederland, dan hoort een woning in het buitenland bij uw bezittingen in box 3. Nederland verleent een vermindering om dubbele belasting te voorkomen, omdat het land waar de woning staat het heffingsrecht heeft. Hoe die vermindering precies uitpakt hangt af van uw totale vermogen en van recente uitspraken over box 3; een fiscalist kan dit voor u doorrekenen.']],
+        ['Leegstand: voorkom schade en ongewenste bewoners', ['De NOS berichtte over leegstaande huizen van Marokkanen in Europa die door anderen in bezit werden genomen. Praktische maatregelen die helpen:'], ['Regelmatige inspectie met foto\u2019s en een kort verslag', 'Water, gas en elektriciteit veilig afsluiten of controleren', 'Sloten, ramen en dak na storm of regen laten nakijken', 'Eigendomsdocumenten en rekeningen (water, elektriciteit, belastingen) op orde en bewaard', 'Een vaste contactpersoon die buren en syndicus kennen']],
+        ['Onderhoud en betalingen op afstand', ['Laat reparaties pas uitvoeren na een offerte met foto\u2019s, betaal per bank en vraag na afloop om bewijs dat het werk klaar is. Een maandelijks overzicht van inkomsten, kosten en bezoeken voorkomt verrassingen.']],
+        ['Hoe DnA helpt', ['DnA Diaspora beheert woningen in Tanger en Noord-Marokko voor eigenaren in Europa: huurders zoeken en contracten opstellen, huur innen, reparaties regelen en controleren, inspecties bij leegstand en een maandelijks verslag. Voor belastingen werken wij samen met uw adviseur; wij geven geen fiscaal advies.']],
+      ],
+      sources: [MEDIAS_6712, ADALA_0703, BLADI_DGI, ABN_BOX3, NOS], cta: 'Vraag een beheergesprek aan',
+    },
+    fr: {
+      title: 'Gérer son bien au Maroc à distance depuis l’Europe | DnA',
+      desc: 'Gérer votre appartement ou maison au Maroc depuis la France ou la Belgique : location selon la loi, impôts, logement vacant, entretien et suivi à distance.',
+      h1: 'Gérer votre bien au Maroc à distance, depuis l’Europe',
+      intro: 'Beaucoup de Marocains résidant en France, en Belgique ou ailleurs en Europe possèdent un bien au Maroc, vide une grande partie de l’année ou loué. La gestion à distance fonctionne quand trois choses sont réglées : un choix clair d’usage, des contrats et des impôts en ordre, et une personne sur place qui contrôle vraiment.',
+      sections: [
+        ['Choisir d’abord l’usage du bien', ['Laisser le bien vide, le louer à l’année ou l’occuper de temps en temps demande une organisation différente. La location à l’année rapporte un revenu mais limite votre propre usage. Un bien vide reste disponible mais exige des visites régulières. Décidez avant de chercher un locataire ou d’acheter des meubles.']],
+        ['Louer : un bail écrit et la règle des trois ans', ['La location d’habitation au Maroc relève de la loi 67-12. Bailleur et locataire peuvent convenir des conditions de révision du loyer, mais une hausse n’est possible qu’après trois ans à compter du contrat ou de la dernière révision judiciaire, et elle est plafonnée par la loi. Fixez donc dès le départ par écrit le loyer, le dépôt de garantie, l’état des lieux (avec photos) et la répartition des charges.']],
+        ['Les impôts au Maroc', ['Les loyers d’un bien situé au Maroc sont imposables au Maroc. Selon le guide fiscal de la DGI destiné aux Marocains résidant à l’étranger, les revenus fonciers bénéficient d’un abattement forfaitaire de 40 % avant application du barème progressif. Les propriétaires ont aussi une obligation de déclaration annuelle. Les règles évoluent : faites vérifier votre situation par un conseiller fiscal.']],
+        ['Les impôts dans votre pays de résidence', ['Votre pays de résidence peut vous demander de déclarer aussi ces revenus ou ce patrimoine. Les conventions fiscales entre le Maroc et la plupart des pays européens évitent la double imposition, mais leur application dépend de votre situation : demandez conseil dans votre pays.']],
+        ['Logement vacant : éviter les dégâts et les occupations', ['La presse néerlandaise (NOS) a décrit des maisons vides de Marocains d’Europe occupées par des tiers. Mesures utiles :'], ['Visites régulières avec photos et court compte rendu', 'Eau, gaz et électricité coupés ou contrôlés', 'Serrures, fenêtres et toiture vérifiées après une tempête ou de fortes pluies', 'Titre de propriété et factures (eau, électricité, taxes) en ordre et conservés', 'Un interlocuteur fixe connu des voisins et du syndic']],
+        ['Entretien et paiements à distance', ['Faites réaliser les réparations après un devis avec photos, payez par virement et demandez la preuve que le travail est terminé. Un relevé mensuel des recettes, des dépenses et des visites évite les mauvaises surprises.']],
+        ['Comment DnA vous aide', ['DnA Diaspora gère des biens à Tanger et dans le Nord du Maroc pour des propriétaires vivant en Europe : recherche de locataires et baux, encaissement des loyers, réparations organisées et contrôlées, visites des logements vacants et relevé mensuel. Pour la fiscalité, nous travaillons avec votre conseiller ; nous ne donnons pas de conseil fiscal.']],
+      ],
+      sources: [MEDIAS_6712, ADALA_0703, BLADI_DGI, NOS], cta: 'Demander un rendez-vous gestion',
+    },
+  },
+  'northern-morocco-industrial-zones': {
+    service: ['commercial', 'industrial'], date: '2026-12-19',
+    en: {
+      title: 'Northern Morocco industrial zones compared | DnA Commercial',
+      desc: 'Tangier Free Zone, Tanger Automotive City, Tetouan Park, Tetouan Shore and the open market compared: who each zone suits and what to check before you lease.',
+      h1: 'Industrial zones in Northern Morocco compared',
+      intro: 'Companies setting up production or logistics around Tangier usually start by asking which zone to choose. The answer depends on your sector, your export share, where your staff live and how much you need to grow. This overview compares the main options so you can draw up a shortlist.',
+      sections: [
+        ['Who runs the zones', ['Tanger Med Zones, a subsidiary of the Tanger Med group, plans, develops and manages Tanger Free Zone, Tanger Automotive City, Tetouan Shore, Renault Tanger Med, Tetouan Park and the Fnideq economic activity zone. Land, buildings and the conditions of each zone are agreed with that operator.']],
+        ['Tanger Free Zone', ['A general free zone of about 440 hectares south of Tangier, around 10 km from the airport and some 56 km from the Tanger Med port terminals. It hosts automotive, aeronautics, electronics, textile, logistics and service companies. It suits exporters that need an established site with many suppliers nearby.']],
+        ['Tanger Automotive City', ['A free zone dedicated to the automotive industry, opened in 2013 close to the Renault Tanger Med plant. It suits suppliers to car makers. Area figures differ between official documents, so confirm the plots actually available with the operator.']],
+        ['Tetouan Park', ['A general industrial and logistics park east of Tangier that mainly hosts activities aimed at the Moroccan market, with light manufacturing and logistics for small and medium companies. Analysts describe it as covering roughly 150 hectares.']],
+        ['Tetouan Shore', ['A business services zone near Tetouan offering rental buildings and offices for offshoring companies such as IT and call centres. It is the option for service operations rather than production.']],
+        ['Free zone or not', ['The free zones have their own legal and fiscal regimes, while some parks in the Tetouan region were set up as industrial zones without free-zone status. Which regime applies depends on your activity and export share; confirm it with the operator and your tax adviser before you sign.']],
+        ['The open market', ['Outside the managed zones, factories, workshops and hangars are let privately in Tangier\u2019s industrial areas and on the roads around the Free Zone. Listings there often promise proximity to the Free Zone or the port; check zoning, permits, power supply and truck access yourself.']],
+        ['Questions to answer before choosing', ['Write down:'], ['Share of production exported, and customs needs', 'Plot or building size now and in five years', 'Power, water and any special utilities', 'Where your workforce lives and how they travel', 'Distance and travel time to the port, the airport and your customers', 'Lease or purchase, and the length of commitment']],
+        ['How DnA helps', ['DnA Commercial turns your requirements into a brief, compares managed zones and the open market, visits shortlisted sites with you and lays out the options side by side. We work alongside your legal, tax and customs advisers; we do not replace them.']],
+      ],
+      sources: [TM_CLUSTERS, TMTAC, UPPLY, OBG_TANGIER], cta: 'Find industrial premises',
+    },
+    fr: {
+      title: 'Zones industrielles du Nord du Maroc comparées | DnA',
+      desc: 'Zone Franche de Tanger, Tanger Automotive City, Tétouan Park, Tétouan Shore et marché libre comparés : à qui convient chaque zone et que vérifier avant de louer.',
+      h1: 'Les zones industrielles du Nord du Maroc comparées',
+      intro: 'Les entreprises qui s’implantent autour de Tanger pour produire ou stocker se demandent d’abord quelle zone choisir. La réponse dépend de votre secteur, de votre part d’export, du lieu de vie de vos équipes et de vos besoins de croissance. Ce panorama compare les principales options pour bâtir une liste restreinte.',
+      sections: [
+        ['Qui gère les zones', ['Tanger Med Zones, filiale du groupe Tanger Med, planifie, développe et gère la Zone Franche de Tanger, Tanger Automotive City, Tétouan Shore, Renault Tanger Med, Tétouan Park et la zone d’activité économique de Fnideq. Les terrains, bâtiments et conditions de chaque zone se négocient avec cet opérateur.']],
+        ['Zone Franche de Tanger', ['Une zone franche généraliste d’environ 440 hectares au sud de Tanger, à une dizaine de kilomètres de l’aéroport et à quelque 56 km des terminaux du port de Tanger Med. Elle accueille l’automobile, l’aéronautique, l’électronique, le textile, la logistique et les services. Elle convient aux exportateurs qui veulent un site établi avec de nombreux fournisseurs à proximité.']],
+        ['Tanger Automotive City', ['Une zone franche dédiée à l’industrie automobile, ouverte en 2013 près de l’usine Renault Tanger Med. Elle s’adresse aux fournisseurs des constructeurs. Les superficies diffèrent selon les documents officiels : confirmez auprès de l’opérateur les lots réellement disponibles.']],
+        ['Tétouan Park', ['Un parc industriel et logistique généraliste qui accueille surtout des activités tournées vers le marché marocain, avec de l’industrie légère et de la logistique pour les PME. Les analystes l’estiment à environ 150 hectares.']],
+        ['Tétouan Shore', ['Une zone de services près de Tétouan qui propose des bâtiments et bureaux en location pour les entreprises d’offshoring, comme l’informatique et les centres d’appels. C’est l’option des activités de services plutôt que de production.']],
+        ['Zone franche ou non', ['Les zones franches ont leur propre régime juridique et fiscal, tandis que certains parcs de la région de Tétouan ont été créés comme zones industrielles sans statut franc. Le régime applicable dépend de votre activité et de votre part d’export : vérifiez-le avec l’opérateur et votre conseiller fiscal avant de signer.']],
+        ['Le marché libre', ['Hors des zones gérées, usines, ateliers et hangars se louent de gré à gré dans les zones industrielles de Tanger et sur les axes autour de la Zone Franche. Les annonces y vantent souvent la proximité de la Zone Franche ou du port ; vérifiez vous-même le zonage, les autorisations, la puissance électrique et l’accès poids lourds.']],
+        ['Questions à trancher avant de choisir', ['Notez :'], ['Part de la production exportée et besoins douaniers', 'Surface du terrain ou du bâtiment aujourd’hui et dans cinq ans', 'Électricité, eau et utilités particulières', 'Lieu de vie et trajets de vos équipes', 'Distance et temps de trajet jusqu’au port, à l’aéroport et à vos clients', 'Location ou achat, et durée d’engagement']],
+        ['Comment DnA vous aide', ['DnA Commercial traduit vos besoins en cahier des charges, compare zones gérées et marché libre, visite avec vous les sites retenus et présente les options côte à côte. Nous travaillons avec vos conseillers juridiques, fiscaux et douaniers, sans les remplacer.']],
+      ],
+      sources: [TM_CLUSTERS, TMTAC, UPPLY, OBG_TANGIER], cta: 'Trouver un local industriel',
     },
   },
 };
